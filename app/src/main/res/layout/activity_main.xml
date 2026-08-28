@@ -8,9 +8,10 @@
     tools:context=".MainActivity">
 
     <ImageView
-        android:id="@+id/imagemFundo"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
+        android:id="@+id/img"
+        android:contentDescription="ImagemAniversario"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:scaleType="centerCrop"
         android:src="@drawable/img"
         app:layout_constraintBottom_toBottomOf="parent"
